@@ -1,4 +1,4 @@
-public class Test {
+public class TestDemo {
     public static void main(String[] args) {
         System.out.println("Hello! This is a simple Java test program.");
     }
